@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahmoud Gamal | Full-Stack Developer (Java Spring Boot & React)</title>
+<meta name="description" content="Portfolio of Mahmoud Gamal, a full-stack developer from Cairo working with Java Spring Boot and React.">
+<meta property="og:title" content="Mahmoud Gamal | Full-Stack Developer">
+<meta property="og:description" content="Java Spring Boot and React projects, explained layer by layer.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mahmoud-gamal11.github.io/Mahmoud-Gamal-Portfolio/assets/og.png">
+<meta property="og:url" content="https://mahmoud-gamal11.github.io/Mahmoud-Gamal-Portfolio/">
+<meta name="twitter:image" content="https://mahmoud-gamal11.github.io/Mahmoud-Gamal-Portfolio/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0c0f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#top">mg<span>://</span>portfolio</a>
+  <nav aria-label="Main">
+    <a href="#work" data-i18n="nav_work">Work</a>
+    <a href="#stack" data-i18n="nav_stack">Stack</a>
+    <a href="#story" data-i18n="nav_story">Story</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">AR</button>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-copy">
+    <p class="tag"><span class="dot"></span><span data-i18n="tag">full-stack developer, Cairo</span></p>
+    <h1><span data-i18n="h1a">I build backends that</span> <em data-i18n="h1b">think</em><br><span data-i18n="h1c">and frontends that</span> <em data-i18n="h1d">feel</em>.</h1>
+    <p class="lead" data-i18n="lead">Java Spring Boot and React. Clean layers, readable code, interfaces people remember. Don't scroll through me. Ask me.</p>
+    <div class="cta">
+      <a class="btn primary" href="#ask" data-i18n="cta1">Ask my profile</a>
+      <a class="btn" id="cvLink" href="assets/Mahmoud-Gamal-CV.pdf" download data-i18n="cta2">Download CV</a>
+    </div>
+    <ul class="facts">
+      <li><b>3</b><span data-i18n="f1">live demos</span></li>
+      <li><b>Java 21</b><span data-i18n="f2">Spring Boot 4</span></li>
+      <li><b>2027</b><span data-i18n="f3">CS, EELU</span></li>
+    </ul>
+  </div>
+  <div class="chat" id="ask" aria-label="Ask about Mahmoud">
+    <div class="chat-bar"><i></i><i></i><i></i><small>ask-mahmoud / scripted preview</small></div>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <div class="chips" id="chips"></div>
+    <p class="chat-note" data-i18n="chatnote">Answers are written by me from my CV and repos. A live AI version is planned.</p>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="sec-head">
+    <p class="kicker">01 / <span data-i18n="work_k">work</span></p>
+    <h2 data-i18n="work_h">One request, through my work.</h2>
+    <p class="sub" data-i18n="work_s">A Spring request travels through layers. Each layer below opens a project that shows how I work at that level.</p>
+  </div>
+  <div class="life" id="life">
+    <div class="rail"><div class="rail-fill" id="railFill"></div><div class="packet" id="packet"></div></div>
+    <div class="layers">
+
+      <article class="layer" data-layer="controller">
+        <div class="layer-meta"><span class="no">01</span><span class="name">CONTROLLER</span><code>GET /products</code></div>
+        <div class="card">
+          <h3>Nile Mart</h3>
+          <p class="role" data-i18n="p_nile_role">Spring Boot MVC web app</p>
+          <p data-i18n="p_nile">Product, brand and category management with a layered controller, service and repository design. Server-rendered Thymeleaf views and form validation, built on Java 21 and Spring Boot 4. The repo sits next to two earlier versions that show the path from plain Java MVC to Spring.</p>
+          <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>Thymeleaf</li><li>Validation</li><li>Maven</li></ul>
+          <div class="links"><a href="https://github.com/Mahmoud-Gamal11/Nile-Mart-Spring-Boot-" target="_blank" rel="noopener" data-i18n="l_repo">View repo</a>
+          <a href="https://github.com/Mahmoud-Gamal11/NileMart" target="_blank" rel="noopener">v1: plain Java MVC</a>
+          <a href="https://github.com/Mahmoud-Gamal11/nile-mart-core-spring-fundemental" target="_blank" rel="noopener">v2: Spring Core</a></div>
+        </div>
+      </article>
+
+      <article class="layer" data-layer="service">
+        <div class="layer-meta"><span class="no">02</span><span class="name">SERVICE</span><code>pricing.apply(order)</code></div>
+        <div class="card">
+          <h3>Masr Delivery</h3>
+          <p class="role" data-i18n="p_masr_role">Food delivery engine in pure Java</p>
+          <p data-i18n="p_masr">Business rules for a delivery platform: customers, restaurants, riders and orders. A menu item factory handles standard, weighted and combo items, and promotions (percentage, fixed amount, free delivery) plug into one pricing service. Reports and loyalty tiers sit on top.</p>
+          <ul class="tags"><li>Java</li><li>OOP</li><li>Factory</li><li>Strategy-style promotions</li></ul>
+          <div class="links"><a href="https://github.com/Mahmoud-Gamal11/Masr-Delivery-" target="_blank" rel="noopener" data-i18n="l_repo">View repo</a></div>
+        </div>
+      </article>
+
+      <article class="layer" data-layer="domain">
+        <div class="layer-meta"><span class="no">03</span><span class="name">DOMAIN</span><code>account.withdraw(amount)</code></div>
+        <div class="card">
+          <h3>Al-Manara Bank</h3>
+          <p class="role" data-i18n="p_bank_role">Banking model with inheritance</p>
+          <p data-i18n="p_bank">A bank domain model with savings, current and fixed-deposit accounts, customer tiers and account statuses, built to practice inheritance, enums and encapsulation.</p>
+          <ul class="tags"><li>Java</li><li>Inheritance</li><li>Enums</li><li>Encapsulation</li></ul>
+          <div class="links"><a href="https://github.com/Mahmoud-Gamal11/Al-Manara-Bank-System" target="_blank" rel="noopener" data-i18n="l_repo">View repo</a></div>
+          <p class="more"><span data-i18n="more_lab">More Java practice:</span>
+            <a href="https://github.com/Mahmoud-Gamal11/Bayt-Al-Hekma-Library-Management-System" target="_blank" rel="noopener">Library system</a> ·
+            <a href="https://github.com/Mahmoud-Gamal11/E-Commerce-Order-Inventory-Manager-" target="_blank" rel="noopener">Order &amp; inventory</a> ·
+            <a href="https://github.com/Mahmoud-Gamal11/Restaurant-Order-Manager" target="_blank" rel="noopener">Restaurant orders (Java 8)</a></p>
+        </div>
+      </article>
+
+      <article class="layer" data-layer="view">
+        <div class="layer-meta"><span class="no">04</span><span class="name">VIEW</span><code>200 OK  text/html</code></div>
+        <div class="cards3">
+          <div class="card">
+            <h3>Elmostaqbal AC</h3>
+            <p class="role" data-i18n="p_ac_role">Arabic RTL service website</p>
+            <p data-i18n="p_ac">A right-to-left Arabic website for an air-conditioning service company in Jeddah: services, AC types, portfolio and contact pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>RTL</li></ul>
+            <div class="links"><a href="https://mahmoud-gamal11.github.io/Elmostaqbal-Air-Condition-/" target="_blank" rel="noopener" data-i18n="l_live">Live demo</a><a href="https://github.com/Mahmoud-Gamal11/Elmostaqbal-Air-Condition-" target="_blank" rel="noopener" data-i18n="l_repo">View repo</a></div>
+          </div>
+          <div class="card">
+            <h3>PresenceHub</h3>
+            <p class="role" data-i18n="p_ph_role">Attendance tracking app</p>
+            <p data-i18n="p_ph">A multi-page attendance product with geofenced check-in, a dashboard, reports, complaints and integrations pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+            <div class="links"><a href="https://mahmoud-gamal11.github.io/PresenceHub-Attendence/" target="_blank" rel="noopener" data-i18n="l_live">Live demo</a><a href="https://github.com/Mahmoud-Gamal11/PresenceHub-Attendence" target="_blank" rel="noopener" data-i18n="l_repo">View repo</a></div>
+          </div>
+          <div class="card">
+            <h3>LoCal Kitchen</h3>
+            <p class="role" data-i18n="p_lk_role">Low-calorie dining website</p>
+            <p data-i18n="p_lk">A multi-page restaurant site with a menu showing calories per dish, meal plans, nutrition, recipes, about and contact pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Animations</li></ul>
+            <div class="links"><a href="https://mahmoud-gamal11.github.io/LoCal-Kitchen/" target="_blank" rel="noopener" data-i18n="l_live">Live demo</a><a href="https://github.com/Mahmoud-Gamal11/LoCal-Kitchen" target="_blank" rel="noopener" data-i18n="l_repo">View repo</a></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="stack" id="stack">
+  <div class="sec-head">
+    <p class="kicker">02 / <span data-i18n="stack_k">stack</span></p>
+    <h2 data-i18n="stack_h">What I work with.</h2>
+  </div>
+  <div class="grid4">
+    <div class="box"><h3 data-i18n="s_back">Backend</h3><p>Java 8+, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security (JWT), REST APIs, Servlets &amp; JSP, Node.js, Express.js</p></div>
+    <div class="box"><h3 data-i18n="s_front">Frontend</h3><p>React.js, JavaScript, TypeScript, HTML, CSS, SASS, Bootstrap, Redux, UX design</p></div>
+    <div class="box"><h3 data-i18n="s_data">Data</h3><p>Oracle Database, SQL, MongoDB</p></div>
+    <div class="box"><h3 data-i18n="s_tools">Tools &amp; CS</h3><p>Git, Maven, JUnit, OOP, design patterns, data structures, algorithms</p></div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="sec-head">
+    <p class="kicker">03 / <span data-i18n="story_k">story</span></p>
+    <h2 data-i18n="story_h">Where I am now.</h2>
+    <p class="sub" data-i18n="story_s">Computer Science student at EELU University (2023 to 2027), building full-stack projects and finishing a Java Spring backend track.</p>
+  </div>
+  <ol class="timeline">
+    <li><time>2024</time><div><h3>NTI CCNA</h3><p data-i18n="t1">CCNA certification, September 2024.</p></div></li>
+    <li><time>2025</time><div><h3>DEPI Front-End Track</h3><p data-i18n="t2">Six months of front-end tools, real-world projects and soft skills (from July 2025).</p></div></li>
+    <li><time>2026</time><div><h3>Route Academy, Java Spring Backend</h3><p data-i18n="t3">Ongoing: Spring Boot, REST APIs, Spring Data JPA, Spring Security with JWT, Oracle Database.</p></div></li>
+    <li><time data-i18n="next">next</time><div><h3 data-i18n="t4h">Ask Mahmoud, live</h3><p data-i18n="t4">A real Spring Boot backend behind the chat above, so the AI is itself a project.</p></div></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <div class="sec-head">
+    <p class="kicker">04 / <span data-i18n="contact_k">contact</span></p>
+    <h2 data-i18n="contact_h">Let's build something.</h2>
+    <p class="sub" data-i18n="contact_s">Open to internships and junior full-stack roles with Java Spring Boot and React.</p>
+  </div>
+  <div class="contact-links" id="contactLinks"></div>
+</section>
+</main>
+
+<footer><span>© <span id="yr"></span> Mahmoud Gamal</span><span data-i18n="foot">Built by hand with HTML, CSS and JavaScript.</span></footer>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
